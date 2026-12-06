@@ -1,0 +1,424 @@
+{
+  "k": 60,
+  "weights": {
+    "0.3": {
+      "bm25_weight": 0.3,
+      "vector_weight": 0.7,
+      "hits": 12,
+      "hit_at_3": 1.0
+    },
+    "0.5": {
+      "bm25_weight": 0.5,
+      "vector_weight": 0.5,
+      "hits": 12,
+      "hit_at_3": 1.0
+    },
+    "0.7": {
+      "bm25_weight": 0.7,
+      "vector_weight": 0.30000000000000004,
+      "hits": 11,
+      "hit_at_3": 0.9166666666666666
+    }
+  },
+  "selected_default_bm25_weight": 0.5,
+  "bm25_hit_at_3": 0.9166666666666666,
+  "vector_hit_at_3": 1.0,
+  "results": [
+    {
+      "question_id": "Q01",
+      "question": "What does POL-HR-014 specify about remote work?",
+      "expected_chunk_id": "HR-014",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "HR-014",
+            "IT-008",
+            "HR-022"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "HR-014",
+            "HR-022",
+            "IT-008"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "HR-014",
+            "HR-022",
+            "IT-008"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q02",
+      "question": "What is the notice requirement under POL-HR-022?",
+      "expected_chunk_id": "HR-022",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "HR-022",
+            "SEC-019",
+            "HR-014"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "HR-022",
+            "HR-030",
+            "HR-014"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "HR-022",
+            "HR-030",
+            "HR-014"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q03",
+      "question": "What is the minimum password length in POL-IT-008?",
+      "expected_chunk_id": "IT-008",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "IT-008",
+            "SEC-019",
+            "LEAVE-005"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "IT-008",
+            "SEC-019",
+            "IT-012"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "IT-008",
+            "IT-012",
+            "IT-025"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q04",
+      "question": "What is the maximum reimbursement amount under POL-FIN-031?",
+      "expected_chunk_id": "FIN-031",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "FIN-031",
+            "SEC-019",
+            "HR-014"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "FIN-031",
+            "SEC-019",
+            "IT-025"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "FIN-031",
+            "IT-025",
+            "SEC-019"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q05",
+      "question": "How many annual leave days are provided by POL-LEAVE-005?",
+      "expected_chunk_id": "LEAVE-005",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "LEAVE-005",
+            "HR-011",
+            "HR-022"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "LEAVE-005",
+            "HR-011",
+            "HR-022"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "LEAVE-005",
+            "HR-011",
+            "HR-030"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q06",
+      "question": "Within how many hours must a lost badge be reported under POL-SEC-019?",
+      "expected_chunk_id": "SEC-019",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "SEC-019",
+            "HR-014",
+            "IT-008"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "SEC-019",
+            "HR-014",
+            "IT-008"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "SEC-019",
+            "HR-014",
+            "FIN-031"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q07",
+      "question": "Can staff perform their regular duties from home during the working week?",
+      "expected_chunk_id": "HR-014",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "HR-014",
+            "HR-011",
+            "LEAVE-005"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "HR-014",
+            "HR-011",
+            "LEAVE-005"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "HR-014",
+            "HR-011",
+            "LEAVE-005"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q08",
+      "question": "How much advance warning should someone give before leaving the organization?",
+      "expected_chunk_id": "HR-022",
+      "bm25_hit": false,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "HR-022",
+            "HR-006",
+            "HR-011"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "HR-022",
+            "HR-006",
+            "LEAVE-005"
+          ]
+        },
+        "0.7": {
+          "hit": false,
+          "top3": [
+            "LEAVE-005",
+            "HR-006",
+            "FIN-014"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q09",
+      "question": "What security steps should I take if someone else may have accessed my account?",
+      "expected_chunk_id": "IT-012",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "IT-012",
+            "SEC-019",
+            "IT-008"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "IT-012",
+            "HR-014",
+            "IT-008"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "IT-012",
+            "HR-014",
+            "IT-008"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q10",
+      "question": "How long after a business journey can I still submit my expense claim?",
+      "expected_chunk_id": "FIN-031",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "FIN-031",
+            "HR-022",
+            "HR-006"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "FIN-031",
+            "HR-022",
+            "IT-025"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "FIN-031",
+            "HR-022",
+            "IT-025"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q11",
+      "question": "How much paid time off can a full-time worker take for illness?",
+      "expected_chunk_id": "HR-011",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "HR-011",
+            "LEAVE-005",
+            "HR-014"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "HR-011",
+            "LEAVE-005",
+            "FIN-031"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "HR-011",
+            "LEAVE-005",
+            "FIN-031"
+          ]
+        }
+      }
+    },
+    {
+      "question_id": "Q12",
+      "question": "Who is responsible for fixing a work laptop that stops functioning through normal use?",
+      "expected_chunk_id": "IT-025",
+      "bm25_hit": true,
+      "vector_hit": true,
+      "hybrid": {
+        "0.3": {
+          "hit": true,
+          "top3": [
+            "IT-025",
+            "HR-014",
+            "IT-012"
+          ]
+        },
+        "0.5": {
+          "hit": true,
+          "top3": [
+            "HR-014",
+            "IT-025",
+            "IT-012"
+          ]
+        },
+        "0.7": {
+          "hit": true,
+          "top3": [
+            "HR-014",
+            "IT-025",
+            "IT-012"
+          ]
+        }
+      }
+    }
+  ]
+}
