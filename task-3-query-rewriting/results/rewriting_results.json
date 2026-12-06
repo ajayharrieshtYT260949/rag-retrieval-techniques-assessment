@@ -1,0 +1,265 @@
+{
+  "total_questions": 10,
+  "baseline_hit_at_3": 0.9,
+  "rewritten_hit_at_3": 1.0,
+  "baseline_hits": 9,
+  "rewritten_hits": 10,
+  "average_baseline_latency_seconds": 2.1979566500289365,
+  "average_rewrite_latency_seconds": 11.721288380026817,
+  "average_llm_latency_seconds": 5.356440340052359,
+  "average_extra_latency_seconds": 9.52333172999788,
+  "paid_api_cost": 0,
+  "cost_note": "Local Ollama inference; no paid API usage.",
+  "results": [
+    {
+      "question_id": "V01",
+      "question": "wfh rules?",
+      "expected_chunk_id": "HR-014",
+      "rewrites": [
+        "What are the WFH (Work From Home) rules?",
+        "Can you provide information on the Work From Home (WFH) guidelines?",
+        "How do I find out the Work From Home (WFH) policies?"
+      ],
+      "baseline_top3": [
+        "FIN-014",
+        "IT-008",
+        "HR-022"
+      ],
+      "rewritten_top3": [
+        "HR-014",
+        "FIN-014",
+        "HR-011"
+      ],
+      "baseline_hit": false,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.901332100154832,
+      "rewrite_llm_latency_seconds": 13.931052700150758,
+      "rewrite_retrieval_latency_seconds": 6.5737197000999
+    },
+    {
+      "question_id": "V02",
+      "question": "notice period",
+      "expected_chunk_id": "HR-022",
+      "rewrites": [
+        "What is the notice period?",
+        "How long is the notice period?",
+        "What is the duration of the notice period?"
+      ],
+      "baseline_top3": [
+        "HR-022",
+        "HR-011",
+        "LEAVE-005"
+      ],
+      "rewritten_top3": [
+        "HR-022",
+        "LEAVE-005",
+        "HR-011"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.133188300067559,
+      "rewrite_llm_latency_seconds": 4.418155499966815,
+      "rewrite_retrieval_latency_seconds": 6.290516600012779
+    },
+    {
+      "question_id": "V03",
+      "question": "password expiry?",
+      "expected_chunk_id": "IT-008",
+      "rewrites": [
+        "What is password expiration?",
+        "How does password expiration work?",
+        "When does a password need to be changed?"
+      ],
+      "baseline_top3": [
+        "IT-008",
+        "HR-022",
+        "SEC-019"
+      ],
+      "rewritten_top3": [
+        "IT-008",
+        "SEC-019",
+        "HR-022"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.11687000002712,
+      "rewrite_llm_latency_seconds": 4.3068075000774115,
+      "rewrite_retrieval_latency_seconds": 6.32749309996143
+    },
+    {
+      "question_id": "V04",
+      "question": "expense claim?",
+      "expected_chunk_id": "FIN-031",
+      "rewrites": [
+        "What is an expense claim?",
+        "How do I make an expense claim?",
+        "What is the process for submitting an expense claim?"
+      ],
+      "baseline_top3": [
+        "FIN-031",
+        "FIN-014",
+        "IT-025"
+      ],
+      "rewritten_top3": [
+        "FIN-031",
+        "FIN-014",
+        "IT-025"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.111437200102955,
+      "rewrite_llm_latency_seconds": 4.51778810005635,
+      "rewrite_retrieval_latency_seconds": 6.375249900156632
+    },
+    {
+      "question_id": "V05",
+      "question": "annual leave?",
+      "expected_chunk_id": "LEAVE-005",
+      "rewrites": [
+        "What is annual leave?",
+        "How do I calculate my annual leave?",
+        "Can you provide information on annual leave policy?"
+      ],
+      "baseline_top3": [
+        "LEAVE-005",
+        "HR-011",
+        "HR-030"
+      ],
+      "rewritten_top3": [
+        "LEAVE-005",
+        "HR-011",
+        "HR-022"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.100158399902284,
+      "rewrite_llm_latency_seconds": 4.4026344998274,
+      "rewrite_retrieval_latency_seconds": 6.369291800074279
+    },
+    {
+      "question_id": "V06",
+      "question": "lost badge?",
+      "expected_chunk_id": "SEC-019",
+      "rewrites": [
+        "I lost my badge.",
+        "My badge is missing.",
+        "I misplaced my badge."
+      ],
+      "baseline_top3": [
+        "SEC-019",
+        "IT-012",
+        "IT-008"
+      ],
+      "rewritten_top3": [
+        "SEC-019",
+        "IT-012",
+        "FIN-014"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.0921221000608057,
+      "rewrite_llm_latency_seconds": 3.9253120000939816,
+      "rewrite_retrieval_latency_seconds": 6.348737599793822
+    },
+    {
+      "question_id": "V07",
+      "question": "sick leave?",
+      "expected_chunk_id": "HR-011",
+      "rewrites": [
+        "What is the policy on taking sick leave?",
+        "How is sick leave handled according to the company's guidelines?",
+        "What are the regulations regarding taking sick leave?"
+      ],
+      "baseline_top3": [
+        "HR-011",
+        "LEAVE-005",
+        "HR-030"
+      ],
+      "rewritten_top3": [
+        "HR-011",
+        "LEAVE-005",
+        "HR-030"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.172400299925357,
+      "rewrite_llm_latency_seconds": 5.064072500215843,
+      "rewrite_retrieval_latency_seconds": 6.366038599982858
+    },
+    {
+      "question_id": "V08",
+      "question": "laptop repair?",
+      "expected_chunk_id": "IT-025",
+      "rewrites": [
+        "What is the process for repairing a laptop?",
+        "How do I find a professional laptop repair service?",
+        "What are the steps to fix a broken laptop myself?"
+      ],
+      "baseline_top3": [
+        "IT-025",
+        "HR-014",
+        "SEC-019"
+      ],
+      "rewritten_top3": [
+        "IT-025",
+        "HR-014",
+        "IT-012"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.114703399827704,
+      "rewrite_llm_latency_seconds": 4.913650000002235,
+      "rewrite_retrieval_latency_seconds": 6.391290299827233
+    },
+    {
+      "question_id": "V09",
+      "question": "probation?",
+      "expected_chunk_id": "HR-006",
+      "rewrites": [
+        "What is probation?",
+        "How is probation defined?",
+        "What is the meaning of probation?"
+      ],
+      "baseline_top3": [
+        "HR-006",
+        "HR-014",
+        "HR-022"
+      ],
+      "rewritten_top3": [
+        "HR-006",
+        "HR-014",
+        "HR-022"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.112797100096941,
+      "rewrite_llm_latency_seconds": 4.019317300058901,
+      "rewrite_retrieval_latency_seconds": 6.3283183998428285
+    },
+    {
+      "question_id": "V10",
+      "question": "maternity leave?",
+      "expected_chunk_id": "HR-030",
+      "rewrites": [
+        "What is maternity leave?",
+        "How long is maternity leave?",
+        "Can I take maternity leave?"
+      ],
+      "baseline_top3": [
+        "HR-030",
+        "LEAVE-005",
+        "HR-011"
+      ],
+      "rewritten_top3": [
+        "HR-030",
+        "LEAVE-005",
+        "HR-011"
+      ],
+      "baseline_hit": true,
+      "rewritten_hit": true,
+      "baseline_latency_seconds": 2.124557600123808,
+      "rewrite_llm_latency_seconds": 4.065613300073892,
+      "rewrite_retrieval_latency_seconds": 6.277824399992824
+    }
+  ]
+}
