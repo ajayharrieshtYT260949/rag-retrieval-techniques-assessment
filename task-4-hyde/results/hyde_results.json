@@ -1,0 +1,298 @@
+{
+  "total_questions": 10,
+  "raw_hit_at_3": 0.9,
+  "rewrite_hit_at_3": 1.0,
+  "hyde_hit_at_3": 1.0,
+  "average_raw_latency_seconds": 0.0002835500054061413,
+  "average_rewrite_latency_seconds": 11.721288380026817,
+  "average_hyde_latency_seconds": 8.202132110018283,
+  "average_hyde_generation_latency_seconds": 5.848192100040615,
+  "average_hyde_embedding_retrieval_latency_seconds": 2.3539400099776686,
+  "paid_api_cost": 0,
+  "helps": [
+    "V01"
+  ],
+  "hurts": [],
+  "results": [
+    {
+      "question_id": "V01",
+      "question": "wfh rules?",
+      "expected_chunk_id": "HR-014",
+      "hypothetical_answer": "Working from home (WFH) policy: Employees are encouraged to work from home when possible to enhance flexibility and reduce commuting time. WFH arrangements must be approved by the manager and comply with company guidelines on equipment, security, and communication. Remote work is subject to the availability of necessary resources and the need for regular interaction with colleagues and supervisors.",
+      "raw_top3": [
+        "FIN-014",
+        "IT-008",
+        "HR-022"
+      ],
+      "rewrite_top3": [
+        "HR-014",
+        "FIN-014",
+        "HR-011"
+      ],
+      "hyde_top3": [
+        "HR-014",
+        "HR-011",
+        "FIN-014"
+      ],
+      "raw_hit": false,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.0007720000576227903,
+      "hyde_generation_latency_seconds": 9.397796200122684,
+      "hyde_embedding_retrieval_latency_seconds": 2.8035232999827713,
+      "hyde_total_latency_seconds": 12.201319500105456
+    },
+    {
+      "question_id": "V02",
+      "question": "notice period",
+      "expected_chunk_id": "HR-022",
+      "hypothetical_answer": "The notice period for resigning from the company is two weeks, unless otherwise agreed upon in writing. This period allows for a smooth transition and ensures that all outstanding tasks are completed.",
+      "raw_top3": [
+        "HR-022",
+        "HR-011",
+        "LEAVE-005"
+      ],
+      "rewrite_top3": [
+        "HR-022",
+        "LEAVE-005",
+        "HR-011"
+      ],
+      "hyde_top3": [
+        "HR-022",
+        "HR-006",
+        "HR-030"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.00014830008149147034,
+      "hyde_generation_latency_seconds": 4.8267376001458615,
+      "hyde_embedding_retrieval_latency_seconds": 2.202884499914944,
+      "hyde_total_latency_seconds": 7.029622100060806
+    },
+    {
+      "question_id": "V03",
+      "question": "password expiry?",
+      "expected_chunk_id": "IT-008",
+      "hypothetical_answer": "Passwords must be changed every 90 days to ensure security. Failure to comply may result in a temporary lockout.",
+      "raw_top3": [
+        "IT-008",
+        "HR-022",
+        "SEC-019"
+      ],
+      "rewrite_top3": [
+        "IT-008",
+        "SEC-019",
+        "HR-022"
+      ],
+      "hyde_top3": [
+        "IT-008",
+        "IT-012",
+        "SEC-019"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.0002210000529885292,
+      "hyde_generation_latency_seconds": 3.943303400184959,
+      "hyde_embedding_retrieval_latency_seconds": 2.303992999950424,
+      "hyde_total_latency_seconds": 6.247296400135383
+    },
+    {
+      "question_id": "V04",
+      "question": "expense claim?",
+      "expected_chunk_id": "FIN-031",
+      "hypothetical_answer": "1. All expense claims must be supported by receipts and detailed justifications.\n2. Expense claims must be submitted within 30 days of the expense being incurred.",
+      "raw_top3": [
+        "FIN-031",
+        "FIN-014",
+        "IT-025"
+      ],
+      "rewrite_top3": [
+        "FIN-031",
+        "FIN-014",
+        "IT-025"
+      ],
+      "hyde_top3": [
+        "FIN-031",
+        "HR-022",
+        "IT-025"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.0001501999795436859,
+      "hyde_generation_latency_seconds": 4.581417500041425,
+      "hyde_embedding_retrieval_latency_seconds": 2.2331379000097513,
+      "hyde_total_latency_seconds": 6.8145554000511765
+    },
+    {
+      "question_id": "V05",
+      "question": "annual leave?",
+      "expected_chunk_id": "LEAVE-005",
+      "hypothetical_answer": "Annual leave is a statutory entitlement for all employees, providing a minimum of 25 days per year. It must be taken within the calendar year and can be used for personal or family reasons. Employees are encouraged to use their annual leave to maintain work-life balance and to take time off for personal matters.",
+      "raw_top3": [
+        "LEAVE-005",
+        "HR-011",
+        "HR-030"
+      ],
+      "rewrite_top3": [
+        "LEAVE-005",
+        "HR-011",
+        "HR-022"
+      ],
+      "hyde_top3": [
+        "LEAVE-005",
+        "HR-011",
+        "HR-030"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.00032379990443587303,
+      "hyde_generation_latency_seconds": 6.600231199990958,
+      "hyde_embedding_retrieval_latency_seconds": 2.5560611998662353,
+      "hyde_total_latency_seconds": 9.156292399857193
+    },
+    {
+      "question_id": "V06",
+      "question": "lost badge?",
+      "expected_chunk_id": "SEC-019",
+      "hypothetical_answer": "Lost badges will be reported to the HR department, and the employee responsible will be contacted to retrieve it. If the badge is not returned within 3 days, it will be considered lost and replaced at the employee's expense.",
+      "raw_top3": [
+        "SEC-019",
+        "IT-012",
+        "IT-008"
+      ],
+      "rewrite_top3": [
+        "SEC-019",
+        "IT-012",
+        "FIN-014"
+      ],
+      "hyde_top3": [
+        "SEC-019",
+        "FIN-014",
+        "HR-022"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.00019359984435141087,
+      "hyde_generation_latency_seconds": 5.433447299990803,
+      "hyde_embedding_retrieval_latency_seconds": 2.2444430999457836,
+      "hyde_total_latency_seconds": 7.677890399936587
+    },
+    {
+      "question_id": "V07",
+      "question": "sick leave?",
+      "expected_chunk_id": "HR-011",
+      "hypothetical_answer": "Sick leave is available to all employees for the purpose of medical treatment or recuperation. It must be reported to HR within 24 hours of the absence. Employees must provide a doctor's note or medical certificate for each absence.",
+      "raw_top3": [
+        "HR-011",
+        "LEAVE-005",
+        "HR-030"
+      ],
+      "rewrite_top3": [
+        "HR-011",
+        "LEAVE-005",
+        "HR-030"
+      ],
+      "hyde_top3": [
+        "HR-011",
+        "HR-022",
+        "HR-030"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.0003535998985171318,
+      "hyde_generation_latency_seconds": 5.546459099976346,
+      "hyde_embedding_retrieval_latency_seconds": 2.250336900120601,
+      "hyde_total_latency_seconds": 7.796796000096947
+    },
+    {
+      "question_id": "V08",
+      "question": "laptop repair?",
+      "expected_chunk_id": "IT-025",
+      "hypothetical_answer": "Laptops are to be maintained by authorized personnel only. Unauthorized attempts to repair or modify a laptop will result in disciplinary action. If you encounter a malfunction, please contact the IT department immediately for assistance.",
+      "raw_top3": [
+        "IT-025",
+        "HR-014",
+        "SEC-019"
+      ],
+      "rewrite_top3": [
+        "IT-025",
+        "HR-014",
+        "IT-012"
+      ],
+      "hyde_top3": [
+        "IT-025",
+        "IT-012",
+        "SEC-019"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.00020150002092123032,
+      "hyde_generation_latency_seconds": 5.094234499847516,
+      "hyde_embedding_retrieval_latency_seconds": 2.2265699000563473,
+      "hyde_total_latency_seconds": 7.320804399903864
+    },
+    {
+      "question_id": "V09",
+      "question": "probation?",
+      "expected_chunk_id": "HR-006",
+      "hypothetical_answer": "Employees must complete a probationary period of two months, during which they must adhere to the company's policies and procedures. Failure to meet expectations may result in termination without further notice.",
+      "raw_top3": [
+        "HR-006",
+        "HR-014",
+        "HR-022"
+      ],
+      "rewrite_top3": [
+        "HR-006",
+        "HR-014",
+        "HR-022"
+      ],
+      "hyde_top3": [
+        "HR-006",
+        "HR-022",
+        "HR-014"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.00021610013209283352,
+      "hyde_generation_latency_seconds": 4.818439000053331,
+      "hyde_embedding_retrieval_latency_seconds": 2.364795899949968,
+      "hyde_total_latency_seconds": 7.183234900003299
+    },
+    {
+      "question_id": "V10",
+      "question": "maternity leave?",
+      "expected_chunk_id": "HR-030",
+      "hypothetical_answer": "Maternity leave is available to employees who meet the eligibility criteria, typically after having been employed for a minimum period and with satisfactory performance. The leave duration is typically 12 weeks, and it includes both the employee's and the child's health and well-being. The policy ensures that the employee can return to work after the leave with the same or equivalent position, and the employer provides support services to facilitate a smooth transition.",
+      "raw_top3": [
+        "HR-030",
+        "LEAVE-005",
+        "HR-011"
+      ],
+      "rewrite_top3": [
+        "HR-030",
+        "LEAVE-005",
+        "HR-011"
+      ],
+      "hyde_top3": [
+        "HR-030",
+        "HR-011",
+        "LEAVE-005"
+      ],
+      "raw_hit": true,
+      "rewrite_hit": true,
+      "hyde_hit": true,
+      "raw_latency_seconds": 0.0002554000820964575,
+      "hyde_generation_latency_seconds": 8.239855200052261,
+      "hyde_embedding_retrieval_latency_seconds": 2.3536543999798596,
+      "hyde_total_latency_seconds": 10.593509600032121
+    }
+  ]
+}
